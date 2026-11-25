@@ -2,7 +2,7 @@
 
 # How To Use Storage
 
-Simple storage usage in lite wearables.
+Simple storage usage in SportWatch devices.
 
 # Preview
 <p align="left">
